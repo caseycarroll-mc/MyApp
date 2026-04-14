@@ -1,0 +1,10 @@
+<svg width="400" height="250" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#f4f4f4" stroke="#CC5500" stroke-width="2"/>
+  <rect x="10" y="10" width="380" height="230" fill="white" stroke="#CC5500" stroke-width="1"/>
+  <text x="20" y="40" font-family="cursive" font-size="18" fill="#CC5500">Vintage Postcard</text>
+  <text x="20" y="70" font-family="Arial" font-size="14" fill="#333">Greetings from the Past!</text>
+  <text x="20" y="100" font-family="Arial" font-size="12" fill="#333">This postcard represents the rich history</text>
+  <text x="20" y="120" font-family="Arial" font-size="12" fill="#333">preserved in our archive.</text>
+  <text x="20" y="150" font-family="Arial" font-size="12" fill="#333">Explore thousands of such treasures.</text>
+  <text x="250" y="220" font-family="cursive" font-size="10" fill="#CC5500">Postcard Archive</text>
+</svg>
