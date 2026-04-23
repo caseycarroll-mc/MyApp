@@ -1,1 +1,2 @@
 Hi, I am Casey. This is my first project.
+I am learning how to use GitHub and I am excited to share my projects with the world. This project is a simple "Hello, World!" program written in React. I hope to learn more about programming and software development as I continue to work on this project and others in the future. Thank you for visiting my GitHub page!
